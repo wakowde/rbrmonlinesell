@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - RBRM IT Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="header-left">
+                <img class="header-img" src="itsolution.jpg" alt="RBRM Logo">
+                <a class="logo" href="index.html">RBRM IT<span>Solutions</span></a>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#products">Products</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="cart.html" class="cart-link">
+                    Cart (<span id="cart-count">0</span>)
+                </a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="mobile-nav">
+                <a href="index.html">Home</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#products">Products</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="cart.html">Cart</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="cart-main">
+        <div class="container">
+            <h1 class="page-title">Shopping Cart</h1>
+            
+            <!-- Cart Status Messages -->
+            <div id="cart-status" class="cart-status"></div>
+            
+            <!-- Empty Cart Message -->
+            <div id="empty-cart" class="empty-cart">
+                <div class="empty-cart-icon">🛒</div>
+                <h2>Your cart is empty</h2>
+                <p>Browse our products and add items to your cart</p>
+                <a href="index.html#products" class="btn primary">Shop Now</a>
+            </div>
+
+            <!-- Cart Items -->
+            <div id="cart-items" class="cart-items"></div>
+
+            <!-- Cart Summary -->
+            <div id="cart-summary" class="cart-summary">
+                <div class="summary-content">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="cart-subtotal">₱0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping:</span>
+                        <span id="cart-shipping">₱200.00</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span>Total:</span>
+                        <span id="cart-total">₱0.00</span>
+                    </div>
+                    <div class="cart-actions">
+                        <button class="btn ghost" onclick="clearCart()">Clear Cart</button>
+                        <button class="btn primary" onclick="proceedToCheckout()">Proceed to Checkout</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Continue Shopping -->
+            <div class="continue-shopping">
+                <a href="index.html#products" class="btn ghost">← Continue Shopping</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> RBRM IT SOLUTIONS — Built with care.</p>
+            <div class="social">
+                <a href="https://www.tiktok.com/@rbrmitsolutionsest2025?_t=ZS-8yt5k6YieEG&_r=1" target="_blank" rel="noopener">TikTok</a>
+                <a href="https://www.facebook.com/profile.php?id=61578625292396" target="_blank" rel="noopener">Facebook</a>
+                <a href="mailto:rbrmitsolutionsest2025@gmail.com">Gmail</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

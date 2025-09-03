@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RBRM IT Solutions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="header-left">
+      <img class="header-img" src="itsolution.jpg" alt="RBRM Logo">
+      <a class="logo" href="#home">RBRM IT<span>Solutions</span></a>
+    </div>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+      <a href="cart.html" class="cart-link">
+        Cart (<span id="cart-count">0</span>)
+      </a>
+    </nav>
+    <button class="mobile-menu-btn" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="mobile-nav">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <div class="container home-inner">
+      <div class="home-text">
+        <h1>Make delightful things. Fast.</h1>
+        <p>An emerging I.T solutions provider committed to helping businesses optimize their technology infrastructure, improve security, and enhance operational efficiency through innovative digital solutions.</p>
+        <div class="home-cta">
+          <a class="btn primary" href="#products">Shop Now</a>
+          <a class="btn ghost" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="home-art">
+        <div class="card mockup">
+          <div class="swatch-row">
+            <div class="swatch sw1"></div>
+            <div class="swatch sw2"></div>
+            <div class="swatch sw3"></div>
+            <div class="swatch sw4"></div>
+          </div>
+          <div class="mockup-content">
+            <h3>IT Solutions</h3>
+            <p>Technology that works</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2 class="section-title">What we build</h2>
+      <p class="lede">Building trust through reliable IT solutions for fast deployment and exceptional user experiences.</p>
+    </div>
+  </section>
+
+  <!-- Products Section (E-commerce) -->
+  <section id="products" class="products">
+    <div class="container">
+      <h2 class="section-title">Our Products</h2>
+      <p class="lede">Shop our comprehensive IT solutions for all your technology needs</p>
+      
+      <!-- UPS Category -->
+      <div class="category-section">
+        <h3 class="category-title">🔋 UPS (Uninterruptible Power Supply)</h3>
+        <div class="products-grid">
+          <!-- Product slots for UPS -->
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-ups-1.jpg" alt="UPS Product 1" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder ups-bg">
+                <div class="product-icon">🔋</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">APC Smart-UPS 1500VA</h3>
+              <p class="product-description">High-performance UPS with advanced battery management and remote monitoring capabilities.</p>
+              <div class="product-price">₱<span class="price-amount">15,999</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-ups-2.jpg" alt="UPS Product 2" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder ups-bg">
+                <div class="product-icon">🔋</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Eaton 5E 650VA</h3>
+              <p class="product-description">Compact and efficient UPS perfect for home offices and small businesses.</p>
+              <div class="product-price">₱<span class="price-amount">4,500</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-ups-3.jpg" alt="UPS Product 3" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder ups-bg">
+                <div class="product-icon">🔋</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Vertiv Liebert PSI5</h3>
+              <p class="product-description">Enterprise-grade UPS system with extended runtime and scalable design.</p>
+              <div class="product-price">₱<span class="price-amount">25,800</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <!-- Empty slot for additional UPS -->
+          <div class="product-card empty-slot">
+            <div class="product-image-container">
+              <div class="image-placeholder ups-bg">
+                <div class="add-product">+ Add Product</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Your UPS Product</h3>
+              <p class="product-description">Add your product description here.</p>
+              <div class="product-price">₱<span class="price-amount">0</span></div>
+              <button class="btn cart" disabled>Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CCTVs Category -->
+      <div class="category-section">
+        <h3 class="category-title">📹 CCTV Security Systems</h3>
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-cctv-1.jpg" alt="CCTV Product 1" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder cctv-bg">
+                <div class="product-icon">📹</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Hikvision 4MP Dome Camera</h3>
+              <p class="product-description">High-resolution dome camera with night vision and weatherproof design.</p>
+              <div class="product-price">₱<span class="price-amount">3,200</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-cctv-2.jpg" alt="CCTV Product 2" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder cctv-bg">
+                <div class="product-icon">📹</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">D-Link 8-Channel NVR Kit</h3>
+              <p class="product-description">Complete surveillance system with 8-channel NVR and 4 IP cameras included.</p>
+              <div class="product-price">₱<span class="price-amount">18,500</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-cctv-3.jpg" alt="CCTV Product 3" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder cctv-bg">
+                <div class="product-icon">📹</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Tapo C200 Pan/Tilt Camera</h3>
+              <p class="product-description">Smart home camera with 360° coverage and mobile app control.</p>
+              <div class="product-price">₱<span class="price-amount">1,899</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card empty-slot">
+            <div class="product-image-container">
+              <div class="image-placeholder cctv-bg">
+                <div class="add-product">+ Add Product</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Your CCTV Product</h3>
+              <p class="product-description">Add your product description here.</p>
+              <div class="product-price">₱<span class="price-amount">0</span></div>
+              <button class="btn cart" disabled>Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cellphones Category -->
+      <div class="category-section">
+        <h3 class="category-title">📱 Smartphones</h3>
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-phone-1.jpg" alt="Phone Product 1" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder phone-bg">
+                <div class="product-icon">📱</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Samsung Galaxy A54 5G</h3>
+              <p class="product-description">Mid-range smartphone with excellent camera and 5G connectivity.</p>
+              <div class="product-price">₱<span class="price-amount">22,990</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-phone-2.jpg" alt="Phone Product 2" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder phone-bg">
+                <div class="product-icon">📱</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Xiaomi Redmi Note 12</h3>
+              <p class="product-description">Budget-friendly smartphone with great performance and battery life.</p>
+              <div class="product-price">₱<span class="price-amount">12,999</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-phone-3.jpg" alt="Phone Product 3" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder phone-bg">
+                <div class="product-icon">📱</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">ASUS ROG Phone 7</h3>
+              <p class="product-description">Gaming smartphone with advanced cooling and high refresh rate display.</p>
+              <div class="product-price">₱<span class="price-amount">45,995</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card empty-slot">
+            <div class="product-image-container">
+              <div class="image-placeholder phone-bg">
+                <div class="add-product">+ Add Product</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Your Phone Product</h3>
+              <p class="product-description">Add your product description here.</p>
+              <div class="product-price">₱<span class="price-amount">0</span></div>
+              <button class="btn cart" disabled>Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Computers Category -->
+      <div class="category-section">
+        <h3 class="category-title">🖥️ Desktop Computers</h3>
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-pc-1.jpg" alt="PC Product 1" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder pc-bg">
+                <div class="product-icon">🖥️</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">HP Pavilion Desktop</h3>
+              <p class="product-description">All-in-one desktop computer perfect for office work and productivity.</p>
+              <div class="product-price">₱<span class="price-amount">35,999</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-pc-2.jpg" alt="PC Product 2" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder pc-bg">
+                <div class="product-icon">🖥️</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Dell OptiPlex 7090</h3>
+              <p class="product-description">Business desktop with enterprise features and reliable performance.</p>
+              <div class="product-price">₱<span class="price-amount">52,500</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-container">
+              <img src="placeholder-pc-3.jpg" alt="PC Product 3" class="product-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="image-placeholder pc-bg">
+                <div class="product-icon">🖥️</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Acer Aspire TC-895</h3>
+              <p class="product-description">Affordable desktop computer with modern specs and compact design.</p>
+              <div class="product-price">₱<span class="price-amount">28,999</span></div>
+              <button class="btn cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card empty-slot">
+            <div class="product-image-container">
+              <div class="image-placeholder pc-bg">
+                <div class="add-product">+ Add Product</div>
+              </div>
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Your Computer Product</h3>
+              <p class="product-description">Add your product description here.</p>
+              <div class="product-price">₱<span class="price-amount">0</span></div>
+              <button class="btn cart" disabled>Add to Cart</button>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Say hello</h2>
+      <p class="lede">Have a project? Tell us about it — we love to help.</p>
+      
+      <div id="form-status" class="form-status"></div>
+      
+      <form class="contact-form" id="contact-form" action="contact.php" method="POST">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="hidden" name="_subject" value="New contact from RBRM IT Solutions website">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <textarea name="message" placeholder="Tell us about your project or how we can help..." rows="4" required></textarea>
+        <div class="form-row">
+          <button class="btn primary" type="submit" id="submit-btn">
+            <span class="btn-text">Send message</span>
+            <span class="btn-loading" style="display: none;">Sending...</span>
+          </button>
+          <button class="btn ghost" type="reset">Reset</button>
+        </div>
+      </form>
+      
+      <div class="contact-info">
+        <h3>Or reach us directly:</h3>
+        <div class="contact-methods">
+          <div class="contact-method">
+            <strong>📧 Email:</strong> 
+            <a href="mailto:rbrmitsolutionsest2025@gmail.com">rbrmitsolutionsest2025@gmail.com</a>
+          </div>
+          <div class="contact-method">
+            <strong>📱 Phone:</strong> 
+            <a href="tel:+639928244212">+63 992 824 4212</a>
+          </div>
+          <div class="contact-method">
+            <strong>📍 Location:</strong> 
+            4049 4th St. Ambassador Lane, Fairlane Subd.,San Vicente, Tarlac City
+          </div>
+          <div class="contact-method">
+            <strong>🕒 Business Hours:</strong> 
+            Monday - Saturday : 9:00 AM - 6:00 PM
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> RBRM IT SOLUTIONS — Built with care.</p>
+    <div class="social">
+      <a href="https://www.tiktok.com/@rbrmitsolutionsest2025?_t=ZS-8yt5k6YieEG&_r=1" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.facebook.com/profile.php?id=61578625292396" target="_blank" rel="noopener">Facebook</a>
+      <a href="mailto:rbrmitsolutionsest2025@gmail.com">Gmail</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
